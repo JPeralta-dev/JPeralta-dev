@@ -1,29 +1,13 @@
-## Welcome, I'm Juan Peralta 👋
+## Hi, I'm Juan David Peralta 👋
 
-## 💫 About Me:
+Backend Engineer (`TypeScript` · `Node.js` · `Python`) focused on Fintech, Blockchain & distributed systems.
 
-💻 I'm passionate about the world of technology and software development, especially creating innovative web applications. 
+### Tech Stack
 
+[![My Skills](https://skillicons.dev/icons?i=ts,js,py,solidity,nodejs,express,fastapi,postgres,mongodb,redis,sqlite,docker,linux,aws,git,github,ansible,vscode)](https://skillicons.dev)
 
-⚡ I'm a natural optimizer, always seeking the most elegant and efficient way to solve problems.
+### Connect
 
-🌱 Every day I seek to grow both professionally and personally, always in constant evolution.  
-
-👥 I believe the best projects are born from teamwork and collaboration between brilliant minds.
-
-## Technologies:
-[![My Skills](https://skillicons.dev/icons?i=solidity,js,ts,py,git,github,nodejs,express,fastapi,postgres,sqlite,docker,linux,aws,vscode,linkedin,notion,ansible)](https://skillicons.dev)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-## Links:
-<!--[![Website](https://img.shields.io/badge/Website-INGCapaDev-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=101010)](https://ingcapadev.com)-->
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-@JuanPeralta-487FCF?style=for-the-badge&logo=LinkedIn&logoColor=white&labelColor=101010)](https://www.linkedin.com/in/juan-david-peralta-fuentes-a7a944268/)
-
-
-## Contact:
-
-[![Email](https://img.shields.io/badge/juandavidperaltafuentes@gmail.com-email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=101010)](mailto:juandavidperaltafuentes@gmail.com)
-
-
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan_David_Peralta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101010)](https://www.linkedin.com/in/juan-david-peralta-fuentes)
+[![Email](https://img.shields.io/badge/Email-juandavidperaltafuentes@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=101010)](mailto:juandavidperaltafuentes@gmail.com)
+[![Kipu](https://img.shields.io/badge/Live_Product-kipufinance.online-10B981?style=for-the-badge&logo=vercel&logoColor=white&labelColor=101010)](https://kipufinance.online)
