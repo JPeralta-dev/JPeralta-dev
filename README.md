@@ -1,4 +1,4 @@
-## Hi, I'm Juan David Peralta 👋
+## Hi, I'm Juan David Peralta 
 
 Backend Engineer (`TypeScript` · `Node.js` · `Python`) focused on Fintech, Blockchain & distributed systems.
 
